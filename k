@@ -1,0 +1,1 @@
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGSGeT6uG01Shj+Brqbe4L5mmAYpD7X50Vf70Z8Yb4mV vitaliy.kosenkov@vkteam.ru
